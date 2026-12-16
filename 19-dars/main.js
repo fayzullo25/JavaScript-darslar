@@ -18,7 +18,7 @@
 //   ism: "satTorAlI",
 //   fam:"iKrOMov"
 // };
-
+// {}
 // function fixIsm(param) {
 //   let bHarf = param.slice(0, 1).toUpperCase();
 //   let qolganHarf = param.slice(1, param.length).toLowerCase();
